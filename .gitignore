@@ -1,0 +1,5 @@
+# Personal settings and runtime files
+config.json
+dimmer.log
+last-morning-reset.txt
+*.bak

@@ -24,7 +24,7 @@ Laptop built-in screens don't support DDC/CI and are skipped. Some USB-C docks a
 ## Install
 
 ```powershell
-git clone https://github.com/<you>/sunset-dimmer.git
+git clone https://github.com/enricdm/sunset-dimmer.git
 cd sunset-dimmer
 copy config.example.json config.json   # then edit it
 .\install.ps1
